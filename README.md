@@ -176,9 +176,13 @@ IF SOMETHING DOESN'T WORK
     (step 1).
   - Still pictures at halftime: check that "Enable HDD" is ticked and points to the included DEV9hdd.raw,
     and boot fresh instead of loading a save state.
-  - Saves missing on a 32 MB card: PCSX2 supports 8-64 MB cards; ask in the thread if your setup won't show them.
+  - Saves missing on a 32 MB card: PCSX2 supports 8-64 MB cards; report it (below) if your setup won't show them.
   - The optional pnach isn't listed under Properties > Patches: its name must be exactly
     SLUS-20919_EB1CC5FE.pnach, in the "patches" folder (not "cheats").
+
+DOWNLOADS AND BUG REPORTS
+  Latest release: https://github.com/2kpcuploads/NFL-2k5/releases/latest
+  Report a problem or ask a question: https://github.com/2kpcuploads/NFL-2k5/issues
 
 SOURCES AND THANKS
   nflverse (rosters, depth charts, play-by-play, schedules, draft), Pro-Football-Reference / Stathead,
