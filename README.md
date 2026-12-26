@@ -10,11 +10,17 @@ Download: https://github.com/2kpcuploads/NFL-2k5/releases/latest
 Bug reports: https://github.com/2kpcuploads/NFL-2k5/issues
 
 Which file do I need?
+
 New here: NFL2K5_Release_3.0.zip (421 MB), the full download.
+
 You already have the 2.1 disc: NFL2K5_Release_3.0_update.zip (52 MB). The disc hasn't changed since 2.1.
+
 Quick install
+
 New here? Apply NFL2K5_Release_2.1.xdelta to your own ISO with xdelta UI (Windows) or Delta Patcher (Windows, Mac, Linux). Save it as a new file.
+
 Pick one pnach and copy it into PCSX2's patches folder. Simple turns on all of 3.0 with one box. Custom has every option as its own box.
+
 In PCSX2, open Properties > Patches for the game and tick your boxes.
 Copy the roster cards into PCSX2's memcards folder and put one in Port 2.
 Boot fresh, not from a save state. Leave every slider at 50.
